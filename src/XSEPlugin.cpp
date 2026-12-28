@@ -209,7 +209,7 @@ bool Load()
 		L"Data/SKSE/Plugins/NativeWaterLightStabilizer.dll",
 		L"Data/SKSE/Plugins/HorizonFix.dll",
 		L"Data/SKSE/Plugins/DynamicWetness.dll",
-		L"Data/SKSE/Plugins/NMN_DeformableTerrain.dll",
+		// NMN_DeformableTerrain.dll removed: DTD 1.4 (Nexus 192402) adds CS 2.1.5 compatibility
 		L"Data/SKSE/Plugins/NativeMeshLightFlickerFix.dll",
 		L"Data/SKSE/Plugins/DripSim.dll",
 		L"Data/SKSE/Plugins/DripSimRain.dll",
